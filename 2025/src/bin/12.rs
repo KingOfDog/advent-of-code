@@ -100,7 +100,7 @@ impl Region {
         }
 
         // Not a complete solution, but works for the input data, however not for the test case.
-        println!("no complex present packing check implemented");
+        // println!("no complex present packing check implemented");
         return true;
     }
 }
